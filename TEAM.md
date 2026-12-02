@@ -10,7 +10,7 @@
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Mảng trong lab | Phần việc phụ trách |
 |---:|---|---|---|---|---|
 | 1 | tqhungdl | | | Kỹ thuật | Điền phần kỹ thuật, hỗ trợ phần nghiệp vụ |
-| 2 | chesschillchill | | | Nghiệp vụ | Điền phần thuật ngữ, catalog, data contract |
+| 2 | chesschillchill | Nguyễn Tiến Đạt | 2A202603752| Nghiệp vụ | Điền phần thuật ngữ, catalog, data contract |
 | 3 | anhphongtrng | | | Nghiệp vụ | Điền phần lineage, golden record, data contract |
 
 ## Vai trong ba ca
