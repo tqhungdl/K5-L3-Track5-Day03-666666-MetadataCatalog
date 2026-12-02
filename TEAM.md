@@ -9,8 +9,9 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Mảng trong lab | Phần việc phụ trách |
 |---:|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| 1 | tqhungdl | | | Kỹ thuật | Điền phần kỹ thuật, hỗ trợ phần nghiệp vụ |
+| 2 | chesschillchill | | | Nghiệp vụ | Điền phần thuật ngữ, catalog, data contract |
+| 3 | anhphongtrng | | | Nghiệp vụ | Điền phần lineage, golden record, data contract |
 
 ## Vai trong ba ca
 
@@ -18,9 +19,7 @@ Vai đổi sau mỗi ca: **dẫn** (giữ nhịp, giữ câu hỏi), **ghi** (đ
 
 | Ca | Dẫn | Ghi | Trình bày | Phản biện |
 |---|---|---|---|---|
-| Ca 1 · PHE | | | | |
-| Ca 2 · Citigroup | | | | |
-| Ca 3 · Target Canada | | | | |
+| Ca 3 · Target Canada | @tqhungdl | @tqhungdl | @chesschillchill | @anhphongtrng |
 
 ## INDIVIDUAL
 
@@ -30,5 +29,10 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - **Phần tôi đã đóng góp**
 - **Điều tôi học được**
+
+### @tqhungdl
+
+- **Phần tôi đã đóng góp**: phần kỹ thuật, data contract
+- **Điều tôi học được**: cách giải quyết mâu thuẫn dữ liệu, cách viết golden record và catalog.
 
 Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
