@@ -11,7 +11,7 @@
 |---:|---|---|---|---|---|
 | 1 | tqhungdl | | | Kỹ thuật | Điền phần kỹ thuật, hỗ trợ phần nghiệp vụ |
 | 2 | chesschillchill | Nguyễn Tiến Đạt | 2A202603752| Nghiệp vụ | Điền phần thuật ngữ, catalog, data contract |
-| 3 | anhphongtrng | | | Nghiệp vụ | Điền phần lineage, golden record, data contract |
+| 3 | anhphongtrng | Trần Nguyễn Anh Phong | 2A202603629 | Nghiệp vụ | Điền phần lineage, golden record, data contract |
 
 ## Vai trong ba ca
 
@@ -39,5 +39,10 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - **Phần tôi đã đóng góp**: phần nghiệp vụ, thuật ngữ, catalog, data contract.
 - **Điều tôi học được**: tầm quan trọng của việc chuẩn hóa cơ sở dữ liệu trước khi triển khai dự án thực tế; cách viết data contract, catalog, viết thuật ngữ tường minh, không vòng lặp.
+
+### @anhphongtrng
+
+- **Phần tôi đã đóng góp**: phần lineage doanh thu theo kênh, golden record tài xế và data contract cho dữ liệu chuyến đi.
+- **Điều tôi học được**: học được cách lần từ một con số trên dashboard về dữ liệu nguồn, cách chọn nguồn cho từng trường khi hồ sơ tài xế mâu thuẫn và cách viết cam kết chất lượng dữ liệu có thể kiểm tra được.
 
 Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
