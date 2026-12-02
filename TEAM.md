@@ -35,4 +35,9 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - **Phần tôi đã đóng góp**: phần kỹ thuật, data contract
 - **Điều tôi học được**: cách giải quyết mâu thuẫn dữ liệu, cách viết golden record và catalog.
 
+### @chesschillchill
+
+- **Phần tôi đã đóng góp**: phần nghiệp vụ, thuật ngữ, catalog, data contract.
+- **Điều tôi học được**: tầm quan trọng của việc chuẩn hóa cơ sở dữ liệu trước khi triển khai dự án thực tế; cách viết data contract, catalog, viết thuật ngữ tường minh, không vòng lặp.
+
 Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
