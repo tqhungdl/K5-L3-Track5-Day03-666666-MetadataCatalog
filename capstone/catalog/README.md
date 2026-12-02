@@ -13,16 +13,16 @@ Quy tắc, kiểm tra tự động sẽ báo lỗi nếu sai:
 
 | Bộ dữ liệu | Mô tả | Owner | Steward | Custodian | Dữ liệu cá nhân | CDE | Nguồn tạo ra |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| su_kien_ung_dung | | | | | | | Ứng dụng đặt xe |
-| chuyen_di | | | | | | | Ứng dụng đặt xe |
-| thanh_toan | | | | | | | Hệ thống thanh toán |
-| stg_chuyen_di | | | | | | | du-lieu/sql/01_stg_chuyen_di.sql |
-| stg_thanh_toan | | | | | | | du-lieu/sql/02_stg_thanh_toan.sql |
-| doanh_thu_theo_kenh | | | | | | | du-lieu/sql/03_doanh_thu_theo_kenh.sql |
-| dashboard_doanh_thu | | | | | | | du-lieu/sql/04_dashboard_doanh_thu.sql |
-| phan_bo_ngan_sach | | | | | | | du-lieu/sql/05_phan_bo_ngan_sach.sql |
-| tai_xe_ung_dung | | | | | Có | | Ứng dụng tài xế |
-| tai_xe_ho_so | | | | | Có | | Nhóm Quản lý tài xế |
-| tai_xe_thanh_toan | | | | | Có | | Hệ thống thanh toán |
+| su_kien_ung_dung |  | Trưởng đội ứng dụng đặt xe | Steward dữ liệu chuyến đi | Trưởng Data Engineering | Không | loai, luc | Ứng dụng đặt xe |
+| chuyen_di |  | Trưởng khối Vận hành | Steward dữ liệu chuyến đi | Trưởng Data Engineering | Có | trang_thai, ket_thuc_luc, gia_cuoc_vnd | Ứng dụng đặt xe |
+| thanh_toan |  | Trưởng khối Tài chính | Steward dữ liệu doanh thu | Trưởng Data Engineering | Không | so_tien, don_vi, trang_thai | Hệ thống thanh toán |
+| stg_chuyen_di |  | Trưởng khối Vận hành | Steward dữ liệu chuyến đi | Trưởng Data Engineering | Có | ket_thuc_luc, gia_cuoc_vnd | du-lieu/sql/01_stg_chuyen_di.sql |
+| stg_thanh_toan |  | Trưởng khối Tài chính | Steward dữ liệu doanh thu | Trưởng Data Engineering | Không | so_tien, don_vi | du-lieu/sql/02_stg_thanh_toan.sql |
+| doanh_thu_theo_kenh |  | Trưởng khối Tài chính | Steward dữ liệu doanh thu | Trưởng Data Engineering | Không | kenh, doanh_thu_vnd | du-lieu/sql/03_doanh_thu_theo_kenh.sql |
+| dashboard_doanh_thu |  | Trưởng khối Tài chính | Steward dữ liệu doanh thu | Trưởng Data Engineering | Không | tuan_bat_dau, doanh_thu_vnd | du-lieu/sql/04_dashboard_doanh_thu.sql |
+| phan_bo_ngan_sach |  | Trưởng Marketing | Steward dữ liệu doanh thu | Trưởng Data Engineering | Không | kenh, ty_le_ngan_sach_pct | du-lieu/sql/05_phan_bo_ngan_sach.sql |
+| tai_xe_ung_dung | Hồ sơ tài xế do tài xế tự khai trên ứng dụng; có bản ghi trùng mã `-B` | Trưởng khối Vận hành | Steward dữ liệu tài xế | Data Engineering | Có | | Ứng dụng tài xế |
+| tai_xe_ho_so | Hồ sơ tài xế đã đối chiếu giấy tờ | Trưởng khối Vận hành | Steward dữ liệu tài xế | Data Engineering | Có | | Nhóm Quản lý tài xế |
+| tai_xe_thanh_toan | Thông tin nhận tiền của tài xế trong hệ thống thanh toán | Trưởng khối Vận hành | Steward dữ liệu tài xế | Data Engineering | Có | | Hệ thống thanh toán |
 
 Cột CDE: ghi tên các cột là phần tử dữ liệu trọng yếu (sai thì ảnh hưởng lớn, hoặc vào báo cáo quan trọng), ví dụ `gia_cuoc_vnd`.
